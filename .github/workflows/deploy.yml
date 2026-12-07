@@ -71,4 +71,4 @@ jobs:
           SSH_HOST: ${{ secrets.STAGING_SSH_HOST }}
 
       - name: Restart application
-        run: ssh staging 'cd ./leafy && ./scripts/restart.sh'
+        run: ssh -T staging
